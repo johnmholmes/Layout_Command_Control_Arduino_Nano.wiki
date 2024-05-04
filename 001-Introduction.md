@@ -10,4 +10,4 @@ To integrate LCC into your layout, you'll need a USB interface to connect to the
 
 ### Why JMRI
 
-### Why Arduino Nano's
+### Arduino Nano's
