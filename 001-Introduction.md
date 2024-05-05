@@ -10,31 +10,31 @@ To integrate LCC into your layout, you'll need a USB interface to connect to the
 
 ### Why JMRI
 
-Using JMRI (Java Model Railroad Interface) with LCC (Layout Command Control) creates a robust and flexible system for managing and controlling model railroads. Here are some compelling reasons to use JMRI with LCC:
+Using JMRI (Java Model Railroad Interface) with LCC (Layout Command Control) creates a robust and flexible system for managing and controlling model railways. Here are some compelling reasons to use JMRI with LCC:
 
-Using JMRI (Java Model Railroad Interface) with LCC (Layout Command Control) creates a robust and flexible system for managing and controlling model railroads. Here are some compelling reasons to use JMRI with LCC:
+Using JMRI (Java Model Railroad Interface) with LCC (Layout Command Control) creates a robust and flexible system for managing and controlling model railways. Here are some compelling reasons to use JMRI with LCC:
 
 1. **Enhanced Interoperability and Compatibility**
-JMRI supports a wide range of model railroad protocols, and its integration with LCC allows for seamless communication between different systems and components. This flexibility is particularly useful for model railroaders who have mixed setups or want to incorporate various devices from different manufacturers.
+JMRI supports a wide range of model railway protocols, and its integration with LCC allows for seamless communication between different systems and components. This flexibility is particularly useful for model railroaders who have mixed setups or want to incorporate various devices from different manufacturers.
 
 2. **Advanced Automation and Control**
-With JMRI's scripting capabilities and extensive set of features, you can create complex automation sequences, control signals, manage turnouts, and define logic for your model railroad. LCC provides a robust backbone for communication between these components, enabling smooth and reliable operation.
+With JMRI's scripting capabilities and extensive set of features, you can create complex automation sequences, control signals, manage turnouts, and define logic for your model railway. LCC provides a robust backbone for communication between these components, enabling smooth and reliable operation.
 
 3. **Simplified Configuration and Management**
 JMRI offers a user-friendly interface for configuring and managing LCC nodes and devices. This makes it easier to set up and maintain a complex layout without needing to delve into low-level hardware configurations. The graphical tools in JMRI, like PanelPro, help visualize and control the layout in real time.
 
 4. **Real-Time Monitoring and Diagnostics**
-JMRI can monitor the status of LCC components in real-time, providing valuable insights into the performance and health of your model railroad system. This monitoring capability is crucial for troubleshooting and ensuring smooth operation, especially in larger or more complex layouts.
+JMRI can monitor the status of LCC components in real-time, providing valuable insights into the performance and health of your model railway system. This monitoring capability is crucial for troubleshooting and ensuring smooth operation, especially in larger or more complex layouts.
 
 5. **Community Support and Customization**
 Both JMRI and LCC have strong communities that contribute to their development and offer support to users. By using JMRI with LCC, you gain access to a wealth of resources, including forums, user groups, and documentation. This community-driven approach encourages customization and innovation, allowing you to tailor your setup to your specific needs.
 
 6. **Scalability and Expandability**
-LCC is designed to be scalable, allowing you to expand your layout over time. JMRI's flexible architecture makes it easy to add new features and components as your model railroad grows. This scalability ensures that your system can adapt to future changes without significant rework.
+LCC is designed to be scalable, allowing you to expand your layout over time. JMRI's flexible architecture makes it easy to add new features and components as your model railway grows. This scalability ensures that your system can adapt to future changes without significant rework.
 
 7. **Integration with Other Technologies**
 JMRI's ability to interface with other technologies, such as DCC (Digital Command Control), MQTT, and IoT devices, opens up possibilities for integrating your model railroad with smart home systems or other automation frameworks. This integration enhances the overall experience and allows for creative applications.
 
-Overall, using JMRI with LCC provides a comprehensive and adaptable solution for managing model railroads, offering the benefits of advanced control, simplified configuration, and strong community support.
+Overall, using JMRI with LCC provides a comprehensive and adaptable solution for managing model railways, offering the benefits of advanced control, simplified configuration, and strong community support.
 
 ### Arduino Nano's
